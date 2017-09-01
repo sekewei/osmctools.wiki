@@ -3,15 +3,15 @@ Welcome to the osmctools wiki!
 By use of the 'osmconvert' tool, the binary .pbf format can be converted to the readable .osm format in XML.
 The .pbf consists of the following tags:
 
--A bounds tag describes the area encoded between locations (minlon,minlat) and (maxlon,maxlat).
+-A __bounds__ tag describes the area between locations (minlon,minlat) and (maxlon,maxlat) which are encoded in the file.
 
--A node tag describes the node's id, location (lon,lat), version, timestamp, changeset, uid, and user. The node can be a shop, a site, or a midpoint of a road.
+-A __node__ tag describes the node's id, location (lon,lat), version, timestamp, changeset, uid, and user. The node can be a shop, a site, or a midpoint of a road.
 
--A way tag describes the way's id, version, timestamp, changeset, uid, user, nd ref, and kv-tag.  The way can be open or closed. A closed way is a polygon. The way can be a road, a building, a pond, or any area.
+-A __way__ tag describes the way's id, version, timestamp, changeset, uid, user, nd ref, and kv-tag.  The way can be open or closed. A closed way is a polygon. The way can be a road, a building, a pond, or any area.
 -- nd ref is the node id used in forming the way.
 -- kv-tag is a key-value tag which can describe the level or name of the road, or the attribute of the polygon.
 
--A relation tag describes the relation's id, version, timestamp, changeset, uid, user, trr-member and kv-tag. A relation can be a bus route, outer polygons with inner polygons, or areas with holes, administrative boundaries. 
+-A __relation__ tag describes the relation's id, version, timestamp, changeset, uid, user, trr-member and kv-tag. A relation can be a bus route, outer polygons with inner polygons, or areas with holes, administrative boundaries. 
 -- trr-member is a member consisting of type, ref, and role attributes. The type can be node, way, or relation whose id is referenced in ref. The role can be outer, inner, stop, subarea, label, house, street, from, to, via, admin_centre, or null. A sequence of (type,ref,role)=(node,node id,stop) trr-members may describe a set of stops in a bus/mrt route. A sequence of (type,ref,role)=(way,way id,) trr-members may describe a set of roads/tracks in a bus/mrt route. The kv-tags then describe the attributes of the route.
 
 A sample of the .osm tags found in taiwan-latest.osm.pbf is as follows.
