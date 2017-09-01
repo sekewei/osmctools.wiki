@@ -3,7 +3,7 @@ Welcome to the osmctools wiki!
 By use of the 'osmconvert' tool, the binary .pbf format can be converted to the readable .osm format in XML.
 The .pbf consists of the following tags:
 
--A __bounds__ tag describes the area between locations (minlon,minlat) and (maxlon,maxlat) which are encoded in the file.
+-A __bounds__ tag describes the area between locations (minlon,minlat) and (maxlon,maxlat) which is encoded in the file.
 
 -A __node__ tag describes the node's id, location (lon,lat), version, timestamp, changeset, uid, and user. The node can be a shop, a site, or a midpoint of a road.
 
