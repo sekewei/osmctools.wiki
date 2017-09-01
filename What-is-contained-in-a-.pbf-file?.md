@@ -7,7 +7,7 @@ The .pbf consists of the following tags:
 
 -A node tag describing the node's id, location (lon,lat), version, timestamp, changeset, uid, and user. The node can be a shop, a site, or a midpoint of a road.
 
--A set of way tags describes the way's id, version, timestamp, changeset, uid, user, nd ref, and kv-tag.  The way can be open or closed. A closed way is a polygon. The way can be a road, a building, a pond, or any area.
+-A way tag describes the way's id, version, timestamp, changeset, uid, user, nd ref, and kv-tag.  The way can be open or closed. A closed way is a polygon. The way can be a road, a building, a pond, or any area.
 -- nd ref is the node id used in forming the way.
 -- kv-tag is a key-value tag which can describe the level or name of the road, or the attribute of the polygon.
 
