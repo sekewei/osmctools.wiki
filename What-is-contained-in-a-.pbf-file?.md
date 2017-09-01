@@ -5,7 +5,7 @@ The .pbf consists of the following tags:
 
 -A bounds tag describes the area encoded between locations (minlon,minlat) and (maxlon,maxlat).
 
--A node tag describing the node's id, location (lon,lat), version, timestamp, changeset, uid, and user. The node can be a shop, a site, or a midpoint of a road.
+-A node tag describes the node's id, location (lon,lat), version, timestamp, changeset, uid, and user. The node can be a shop, a site, or a midpoint of a road.
 
 -A way tag describes the way's id, version, timestamp, changeset, uid, user, nd ref, and kv-tag.  The way can be open or closed. A closed way is a polygon. The way can be a road, a building, a pond, or any area.
 -- nd ref is the node id used in forming the way.
