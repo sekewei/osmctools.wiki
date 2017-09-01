@@ -99,3 +99,4 @@ A sample of the .osm tags found in taiwan-latest.osm.pbf is as follows.
                 <tag k="public_transport:version" v="1"/>
         </relation>
 ```
+Reference: [OSM XML Format](http://wiki.openstreetmap.org/wiki/OSM_XML)
